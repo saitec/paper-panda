@@ -5,7 +5,7 @@ import Scene from "./Scene";
 import * as THREE from "three/webgpu";
 import normalizeWheel from "normalize-wheel";
 
-const Experience = () => {
+const Experience = ({ webgpu = true }) => {
   const camera = useRef();
   const cameraGroup = useRef();
   const scrollProgress = useRef(0);
@@ -119,7 +119,9 @@ const Experience = () => {
       flat={true}
       gl={(props) => {
         extend(THREE);
-        const renderer = new THREE.WebGPURenderer(props);
+        // Without a WebGPU adapter, start on WebGL 2 directly: a failed
+        // WebGPU attempt can leave the canvas unable to give a WebGL context.
+        const renderer = new THREE.WebGPURenderer({ ...props, forceWebGL: !webgpu });
         return renderer.init().then(() => renderer);
       }}
       style={{ width: "100vw", height: "100vh" }}
