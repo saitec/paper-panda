@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/models/
+public/textures/
+public/basis/
+public/draco/
+public/fonts/
+public/LICENSE.md
