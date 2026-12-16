@@ -1,0 +1,7 @@
+{
+  "name": "paper-panda-tools",
+  "private": true,
+  "description": "Decode, edit, re-encode, diff and film the KTX2 texture atlases.",
+  "dependencies": { "pngjs": "^7.0.0", "ktx2-encoder": "0.5.1", "gifenc": "^1.0.3" },
+  "devDependencies": { "playwright-core": "~1.48.2" }
+}
