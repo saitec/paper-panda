@@ -1,0 +1,4 @@
+node_modules/
+dist/
+showcase/kit/
+.DS_Store
