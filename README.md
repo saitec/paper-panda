@@ -414,3 +414,5 @@ you copy in before `pnpm build`.
 - **Showcase page:** built with [Stageshow](https://github.com/benjitaylor/skills) by Benji Taylor (MIT).
 - **Fonts:** Gochi Hand, Shadows Into Light, Patrick Hand, Reenie Beanie (Google Fonts, OFL).
 - **Libraries:** three.js, React Three Fiber, drei, Basis Universal, Draco, ktx2-encoder, gifenc, Playwright.
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
