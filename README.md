@@ -4,6 +4,8 @@
 
 **A panda rides a bicycle through a notebook world. Every word along the way is Sai's.**
 
+**Hosted version:** https://saitec.github.io/paper-panda/
+
 [**▶ Take the ride**](https://saitec.github.io/paper-panda/demo/) &nbsp;·&nbsp;
 [**How it was made**](https://saitec.github.io/paper-panda/) &nbsp;·&nbsp;
 [Original by Andrew Woan](https://github.com/andrewwoan/mr-pandas-psychologically-safe-portfolio)
